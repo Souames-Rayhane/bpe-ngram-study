@@ -1,0 +1,26 @@
+# corpora (see README)
+data/
+
+# build output
+build/
+*.o
+*.exe
+bpe/bpe
+ngram/ngram
+
+# generated token files
+*.ids
+
+# python
+__pycache__/
+*.pyc
+.venv/
+
+# editor / os
+.vscode/
+.DS_Store
+Thumbs.db
+
+# secrets
+.env
+.claude/settings.local.json
